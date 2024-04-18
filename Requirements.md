@@ -6,3 +6,4 @@
 6. The linter should have the ability to run multiple checks on multiple classes (<300 lines) in under 1 minute
 7. The linter should have the ability to generate AI assisted feedback.
 8. The linter should have the ability to generate a UML diagram of classes.
+9. The linter should have the ability to alter and save Java .class files
